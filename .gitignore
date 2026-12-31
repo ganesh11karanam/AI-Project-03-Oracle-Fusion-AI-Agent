@@ -1,0 +1,28 @@
+﻿# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local databases, audit records, and logs
+*.db
+*.sqlite
+*.sqlite3
+audit_data/
+logs/
+*.log
+
+# Editor and generated output
+.vscode/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+Thumbs.db
